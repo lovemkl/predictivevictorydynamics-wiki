@@ -17,17 +17,22 @@
   },
   "home": {
     "meta": {
-      "title": "Predictive Victory Dynamics: Genshin Event Guide & Picks",
+      "title": "Predictive Victory Dynamics (Genshin 7.1): Guide & Results",
       "description": "The Predictive Victory Dynamics wiki — daily predictions, the full round schedule, Victory Emblem betting mechanics, rewards and scoring explained."
     },
     "hero": {
       "eyebrow": "Genshin Impact 7.1 Event Wiki",
-      "title": "Predictive Victory Dynamics Wiki",
+      "title": "Predictive Victory Dynamics — Genshin Impact 7.1 Event Guide",
       "description": "The limited-time betting event of Genshin Impact Version 7.1. Sixteen teams, a Round of 16 knockout bracket and eight daily rounds — wager your Victory Emblems on simulated battles, call the winners and earn rewards that scale with your accuracy. This wiki tracks every round with daily picks, the full bracket breakdown, the scoring math and the strategy that protects your bankroll.",
       "primaryCta": "Read the Event Guide",
       "secondaryCta": "Watch the Event Guide",
       "tertiaryCta": "All Guides",
-      "stats": ["Version 7.1 Limited Event", "Round of 16 Bracket", "Daily Prediction Rounds", "Victory Emblem Wagering"]
+      "stats": [
+        "Version 7.1 Limited Event",
+        "Round of 16 Bracket",
+        "Daily Prediction Rounds",
+        "Victory Emblem Wagering"
+      ]
     },
     "updates": {
       "title": "Round Tracker",
@@ -38,21 +43,54 @@
       "eyebrow": "Win the Event in Four Steps",
       "title": "Your Daily Prediction Routine",
       "cards": [
-        { "number": "1", "title": "Check the Board", "description": "Open the event panel, read the day's matchups and note yesterday's resolves — form lines are today's evidence." },
-        { "number": "2", "title": "Claim Your Emblems", "description": "Daily task top-ups fund your bankroll and expire at every reset — ten seconds, every day, no exceptions." },
-        { "number": "3", "title": "Read, Then Bet", "description": "Roster audit, energy economy, reaction map, form line, crowd read — stake in proportion to confidence, never to mood." },
-        { "number": "4", "title": "Watch the Resolve", "description": "The simulations are your data: every resolve sharpens your model for the late rounds where payouts peak." }
+        {
+          "number": "1",
+          "title": "Check the Board",
+          "description": "Open the event panel, read the day's matchups and note yesterday's resolves — form lines are today's evidence."
+        },
+        {
+          "number": "2",
+          "title": "Claim Your Emblems",
+          "description": "Daily task top-ups fund your bankroll and expire at every reset — ten seconds, every day, no exceptions."
+        },
+        {
+          "number": "3",
+          "title": "Read, Then Bet",
+          "description": "Roster audit, energy economy, reaction map, form line, crowd read — stake in proportion to confidence, never to mood."
+        },
+        {
+          "number": "4",
+          "title": "Watch the Resolve",
+          "description": "The simulations are your data: every resolve sharpens your model for the late rounds where payouts peak."
+        }
       ]
     },
     "popular": {
       "eyebrow": "Most-Read This Week",
       "title": "Trending Now",
-      "quickLinks": ["Predictions", "Rewards", "Guide", "Strategy"],
+      "quickLinks": [
+        "Predictions",
+        "Rewards",
+        "Guide",
+        "Strategy"
+      ],
       "cards": [
-        { "title": "Daily Predictions", "description": "Every round's recommended picks and the reasoning behind each call — updated daily through the grand final." },
-        { "title": "Rewards & Milestones", "description": "The full prize structure — per-round payouts, final conversion tiers and the claim deadlines that catch players out." },
-        { "title": "Event Guide", "description": "What Predictive Victory Dynamics is, how to join, the daily schedule and the Victory Emblem economy in one read." },
-        { "title": "Betting Strategy", "description": "Why all-in almost never pays, the scaled-staking framework and the discipline rules that keep your record clean." }
+        {
+          "title": "Daily Predictions",
+          "description": "Every round's recommended picks and the reasoning behind each call — updated daily through the grand final."
+        },
+        {
+          "title": "Rewards & Milestones",
+          "description": "The full prize structure — per-round payouts, final conversion tiers and the claim deadlines that catch players out."
+        },
+        {
+          "title": "Event Guide",
+          "description": "What Predictive Victory Dynamics is, how to join, the daily schedule and the Victory Emblem economy in one read."
+        },
+        {
+          "title": "Betting Strategy",
+          "description": "Why all-in almost never pays, the scaled-staking framework and the discipline rules that keep your record clean."
+        }
       ]
     },
     "aboutGame": {
@@ -62,12 +100,30 @@
         "This wiki is the fan-built companion to the event: daily predictions with reasoning, the full bracket and team profiles, the wagering mechanics, the scoring and payout system, the complete reward list and the bankroll strategy that ties it all together. No account power required — prediction skill is the only currency."
       ],
       "stats": [
-        { "label": "Game", "value": "Genshin Impact" },
-        { "label": "Version", "value": "7.1" },
-        { "label": "Developer", "value": "HoYoverse" },
-        { "label": "Teams", "value": "16" },
-        { "label": "Rounds", "value": "8 Daily" },
-        { "label": "Currency", "value": "Victory Emblems" }
+        {
+          "label": "Game",
+          "value": "Genshin Impact"
+        },
+        {
+          "label": "Version",
+          "value": "7.1"
+        },
+        {
+          "label": "Developer",
+          "value": "HoYoverse"
+        },
+        {
+          "label": "Teams",
+          "value": "16"
+        },
+        {
+          "label": "Rounds",
+          "value": "8 Daily"
+        },
+        {
+          "label": "Currency",
+          "value": "Victory Emblems"
+        }
       ],
       "cta": "Explore All Guides"
     },
@@ -82,7 +138,11 @@
           "href": "/predictions/daily-predictions-schedule",
           "displayType": "code-cards",
           "highlights": [
-            { "label": "Round 7-8", "detail": "Semifinals and grand final — the highest-payout boards of the event", "badge": "Live" }
+            {
+              "label": "Round 7-8",
+              "detail": "Semifinals and grand final — the highest-payout boards of the event",
+              "badge": "Archived"
+            }
           ]
         },
         {
@@ -92,9 +152,18 @@
           "href": "/guide/predictive-victory-dynamics-guide",
           "displayType": "step-by-step",
           "highlights": [
-            { "label": "1", "detail": "Join the event — AR 20, no team building required" },
-            { "label": "2", "detail": "Daily loop: announce, analyze, wager, resolve" },
-            { "label": "3", "detail": "Claim final rewards the day after the grand final" }
+            {
+              "label": "1",
+              "detail": "Join the event — AR 20, no team building required"
+            },
+            {
+              "label": "2",
+              "detail": "Daily loop: announce, analyze, wager, resolve"
+            },
+            {
+              "label": "3",
+              "detail": "Claim final rewards the day after the grand final"
+            }
           ]
         },
         {
@@ -104,9 +173,18 @@
           "href": "/guide/predictive-victory-dynamics-how-to-predict",
           "displayType": "step-by-step",
           "highlights": [
-            { "label": "1", "detail": "Roster audit — carries and batteries over headline names" },
-            { "label": "2", "detail": "Energy economy — burst frequency wins simulations" },
-            { "label": "3", "detail": "Crowd read — where the public money overcorrects" }
+            {
+              "label": "1",
+              "detail": "Roster audit — carries and batteries over headline names"
+            },
+            {
+              "label": "2",
+              "detail": "Energy economy — burst frequency wins simulations"
+            },
+            {
+              "label": "3",
+              "detail": "Crowd read — where the public money overcorrects"
+            }
           ]
         },
         {
@@ -116,10 +194,22 @@
           "href": "/predictions/round-of-16-teams",
           "displayType": "tier-grid",
           "highlights": [
-            { "label": "S", "detail": "Attrition teams — sustain and ER win the long fight" },
-            { "label": "A", "detail": "Hybrids — adaptive pacing, the late-bracket survivors" },
-            { "label": "B", "detail": "Tempo teams — dominate or collapse by the clock" },
-            { "label": "C", "detail": "Gimmicks — one matchup wonders, none survived" }
+            {
+              "label": "S",
+              "detail": "Attrition teams — sustain and ER win the long fight"
+            },
+            {
+              "label": "A",
+              "detail": "Hybrids — adaptive pacing, the late-bracket survivors"
+            },
+            {
+              "label": "B",
+              "detail": "Tempo teams — dominate or collapse by the clock"
+            },
+            {
+              "label": "C",
+              "detail": "Gimmicks — one matchup wonders, none survived"
+            }
           ]
         },
         {
@@ -129,9 +219,18 @@
           "href": "/rewards/predictive-victory-dynamics-rewards",
           "displayType": "card-list",
           "highlights": [
-            { "label": "💎", "detail": "Primogems — top tiers pay a meaningful pull fraction" },
-            { "label": "🏆", "detail": "Final conversion — Emblem total and accuracy record" },
-            { "label": "⏰", "detail": "Claim deadlines — dailies reset, finals expire with the panel" }
+            {
+              "label": "💎",
+              "detail": "Primogems — top tiers pay a meaningful pull fraction"
+            },
+            {
+              "label": "🏆",
+              "detail": "Final conversion — Emblem total and accuracy record"
+            },
+            {
+              "label": "⏰",
+              "detail": "Claim deadlines — dailies reset, finals expire with the panel"
+            }
           ]
         },
         {
@@ -141,9 +240,18 @@
           "href": "/rewards/scoring-payout-system",
           "displayType": "card-list",
           "highlights": [
-            { "label": "⚖", "detail": "Two levers — bankroll growth and the accuracy record" },
-            { "label": "🔥", "detail": "Streak bonuses — consistency pays a premium" },
-            { "label": "🎯", "detail": "Stake-blind tiers — accuracy outranks heroics" }
+            {
+              "label": "⚖",
+              "detail": "Two levers — bankroll growth and the accuracy record"
+            },
+            {
+              "label": "🔥",
+              "detail": "Streak bonuses — consistency pays a premium"
+            },
+            {
+              "label": "🎯",
+              "detail": "Stake-blind tiers — accuracy outranks heroics"
+            }
           ]
         },
         {
@@ -153,9 +261,18 @@
           "href": "/tips/missable-checklist",
           "displayType": "step-by-step",
           "highlights": [
-            { "label": "1", "detail": "Open panel, read the board, note yesterday's form" },
-            { "label": "2", "detail": "Claim dailies — the most-missed payout in the event" },
-            { "label": "3", "detail": "Place picks, watch a resolve, check your standing" }
+            {
+              "label": "1",
+              "detail": "Open panel, read the board, note yesterday's form"
+            },
+            {
+              "label": "2",
+              "detail": "Claim dailies — the most-missed payout in the event"
+            },
+            {
+              "label": "3",
+              "detail": "Place picks, watch a resolve, check your standing"
+            }
           ]
         },
         {
@@ -165,9 +282,18 @@
           "href": "/tips/betting-strategy",
           "displayType": "card-list",
           "highlights": [
-            { "label": "🃏", "detail": "All-in — almost always wrong, one defensible case" },
-            { "label": "📏", "detail": "Scaled staking — stake what your evidence supports" },
-            { "label": "🛡", "detail": "Reserve rule — arrive at the finals able to play them" }
+            {
+              "label": "🃏",
+              "detail": "All-in — almost always wrong, one defensible case"
+            },
+            {
+              "label": "📏",
+              "detail": "Scaled staking — stake what your evidence supports"
+            },
+            {
+              "label": "🛡",
+              "detail": "Reserve rule — arrive at the finals able to play them"
+            }
           ]
         }
       ]
@@ -176,10 +302,22 @@
       "title": "Frequently Asked Questions",
       "description": "Quick answers to the most common questions about the event.",
       "items": [
-        { "question": "What is Predictive Victory Dynamics?", "answer": "The limited-time betting event of Genshin Impact Version 7.1 — sixteen teams play a Round of 16 knockout bracket across eight daily rounds of auto-resolved battles, and you wager Victory Emblems on each match's winner for rewards that scale with your prediction accuracy." },
-        { "question": "Is Predictive Victory Dynamics free?", "answer": "Yes — the event is fully in-game and free. Victory Emblems are event currency with no real-money path, and no team building is required: the sixteen rosters are fixed, so prediction skill is all that matters." },
-        { "question": "What happens if I miss a day?", "answer": "That day's prediction payouts and daily task Emblem top-up are permanently missed — the bracket continues without you and there is no retroactive window. Resume the next day; the late rounds still carry the largest payouts." },
-        { "question": "How do rewards work?", "answer": "Two streams: per-round payouts settle automatically after each daily resolve, and a final conversion turns your Emblem total and accuracy record into tiered rewards — Primogems, Mora and materials — that must be claimed before the event page closes." }
+        {
+          "question": "What is Predictive Victory Dynamics?",
+          "answer": "The limited-time betting event of Genshin Impact Version 7.1 — sixteen teams play a Round of 16 knockout bracket across eight daily rounds of auto-resolved battles, and you wager Victory Emblems on each match's winner for rewards that scale with your prediction accuracy."
+        },
+        {
+          "question": "Is Predictive Victory Dynamics free?",
+          "answer": "Yes — the event is fully in-game and free. Victory Emblems are event currency with no real-money path, and no team building is required: the sixteen rosters are fixed, so prediction skill is all that matters."
+        },
+        {
+          "question": "What happens if I miss a day?",
+          "answer": "That day's prediction payouts and daily task Emblem top-up are permanently missed — the bracket continues without you and there is no retroactive window. Resume the next day; the late rounds still carry the largest payouts."
+        },
+        {
+          "question": "How do rewards work?",
+          "answer": "Two streams: per-round payouts settle automatically after each daily resolve, and a final conversion turns your Emblem total and accuracy record into tiered rewards — Primogems, Mora and materials — that must be claimed before the event page closes."
+        }
       ]
     },
     "finalCta": {

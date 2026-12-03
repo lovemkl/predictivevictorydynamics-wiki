@@ -32,7 +32,8 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
     description: "Fan wiki for the Genshin Impact Predictive Victory Dynamics event — daily predictions, round schedule, rewards, scoring and betting strategy.",
     openGraph: { type: "website", locale, url: siteUrl, siteName: "Predictive Victory Dynamics Wiki", images: [{ url: image }] },
     twitter: { card: "summary_large_image", images: [image] },
-    alternates: { canonical: siteUrl, languages: { en: siteUrl, es: siteUrl + "/es", pt: siteUrl + "/pt", de: siteUrl + "/de", "x-default": siteUrl } },
+    icons: { icon: [{ url: "/favicon.ico" }, { url: "/favicon-32x32.png", sizes: "32x32", type: "image/png" }, { url: "/favicon-16x16.png", sizes: "16x16", type: "image/png" }], apple: "/apple-touch-icon.png" },
+    manifest: "/manifest.json",
   };
 }
 
