@@ -1,3 +1,4 @@
+import { legalMetadata } from "@/lib/legal-metadata";
 import { LegalPage } from "@/components/legal-page";
 
 export default function TermsOfServicePage() {
@@ -8,4 +9,9 @@ export default function TermsOfServicePage() {
       <p>By using this site, you agree not to misuse it, attempt unauthorized access, or present this fan wiki as an official Predictive Victory Dynamics, Genshin Impact, or HoYoverse property.</p>
     </LegalPage>
   );
+}
+
+export async function generateMetadata({ params }: { params: Promise<{ locale: string }> }) {
+  const { locale } = await params;
+  return legalMetadata("/terms-of-service", locale, "Terms of Service", "Read the terms for using this independent fan wiki and its information.");
 }
