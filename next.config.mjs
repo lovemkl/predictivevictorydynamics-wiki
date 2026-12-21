@@ -15,6 +15,7 @@ const withMDX = createMDX({
 const nextConfig = {
   async redirects() {
     return [
+      { source: "/:path*", has: [{ type: "host", value: "www\\.predictivevictorydynamics\\.wiki" }], destination: "https://predictivevictorydynamics.wiki/:path*", permanent: true },
       { source: "/es", destination: "/", permanent: true },
       { source: "/es/:path*", destination: "/", permanent: true },
       { source: "/pt", destination: "/", permanent: true },
