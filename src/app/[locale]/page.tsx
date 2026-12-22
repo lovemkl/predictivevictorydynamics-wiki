@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import { getMessages } from "next-intl/server";
 import { JsonLd, WikiSidebar } from "@/components/site";
-import { getAllContent, getDynamicNavigation, type ContentItem, CONTENT_TYPES } from "@/lib/content";
+import { getAllContent, getSiteNavigation, type ContentItem, CONTENT_TYPES } from "@/lib/content";
 import { routing, type Locale } from "@/i18n/routing";
 import en from "@/locales/en.json";
 import HomePageClient from "./HomePageClient";
@@ -25,7 +25,7 @@ export default async function LocaleHomePage({ params }: { params: Promise<{ loc
   const { locale } = await params;
   const loc = locale as Locale;
   const messages = (await getMessages({ locale })) as Messages;
-  const navGroups = getDynamicNavigation(loc);
+  const navGroups = await getSiteNavigation(loc);
   const webSite = { "@context": "https://schema.org", "@type": "WebSite", name: "Predictive Victory Dynamics Wiki", url: siteUrl, description: messages.home.meta.description };
   const videoGame = { "@context": "https://schema.org", "@type": "VideoGame", name: "Predictive Victory Dynamics", description: "Predictive Victory Dynamics is the limited-time betting event of Genshin Impact Version 7.1 — sixteen teams play a Round of 16 knockout bracket across eight daily rounds of auto-resolved battles, and players wager Victory Emblems on each match's winner for rewards that scale with prediction accuracy.", genre: ["Prediction", "Strategy"], gamePlatform: ["PC", "PS5", "PS4", "Mobile"], playMode: "SinglePlayer", applicationCategory: "Game", publisher: { "@type": "Organization", name: "HoYoverse" }, url: siteUrl, image: `${siteUrl}/images/hero.webp` };
   const faqData = { "@context": "https://schema.org", "@type": "FAQPage", mainEntity: messages.home.faq.items.map((item) => ({ "@type": "Question", name: item.question, acceptedAnswer: { "@type": "Answer", text: item.answer } })) };

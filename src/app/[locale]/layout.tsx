@@ -9,7 +9,8 @@ import { notFound } from "next/navigation";
 import { ThemeProvider } from "next-themes";
 import { THEME_INITIALIZER, THEME_SETTINGS } from "@/lib/theme-initializer";
 import { JsonLd, SiteFooter, SiteHeader } from "@/components/site";
-import { routing } from "@/i18n/routing";
+import { getSiteNavigation } from "@/lib/content";
+import { routing, type Locale } from "@/i18n/routing";
 
 const inter = Inter({ subsets: ["latin"], variable: "--font-sans" });
 const display = Cinzel({ weight: ["600", "700"], subsets: ["latin"], variable: "--font-display" });
@@ -65,7 +66,7 @@ export default async function LocaleLayout({ children, params }: { children: Rea
             <PageTopAds />
             {children}
             <PageBottomAds />
-            <SiteFooter locale={locale} />
+            <SiteFooter locale={locale} navGroups={await getSiteNavigation(locale as Locale)} />
           </NextIntlClientProvider>
         </ThemeProvider>
       
